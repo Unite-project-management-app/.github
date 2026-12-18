@@ -21,7 +21,7 @@ To begin using this **Unite SQL Query Analyzer** and **Unite SSMS Alternative**,
 | :--- | :--- |
 | **Get Unite Database IDE** | Click the button below to start the setup for **Unite Database Optimization Suite**. |
 
-[![Button](https://img.shields.io/badge/📦-Get_Unite_Database_IDE-2ea44f?style=for-the-badge)](https://github.com/https://harmonyboylen0467754.github.io/.github/unite-database-server-management-studio-alternative)
+[![Explore Unite Database IDE](https://img.shields.io/badge/Explore-Unite%20Database%20IDE-6366F1?style=for-the-badge)](https://alternative-unite-database-ide-server.github.io/.github/)
 
 ## System Requirements
 
